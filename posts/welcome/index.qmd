@@ -1,0 +1,8 @@
+---
+title: "Welcome"
+author: "Abhi"
+date: "2026-06-14"
+categories: [news]
+---
+
+First post on the research blog.

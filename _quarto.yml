@@ -1,0 +1,26 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Research"
+  site-url: https://abhiamishra.github.io/research/
+  description: "Code and research notes"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Posts
+      - about.qmd
+    right:
+      - icon: github
+        href: https://github.com/abhiamishra
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+
+execute:
+  freeze: auto

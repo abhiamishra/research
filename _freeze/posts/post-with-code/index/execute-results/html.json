@@ -1,0 +1,12 @@
+{
+  "hash": "fdfdd205ea823f8ce690baa0cec43959",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"Hello, Quarto\"\nauthor: \"Abhi\"\ndate: \"2026-06-17\"\ncategories: [python, demo]\n---\n\nA quick test that Python execution and figure rendering work end to end.\n\n::: {#4479d3c8 .cell execution_count=1}\n``` {.python .cell-code}\nimport matplotlib.pyplot as plt\nimport numpy as np\n\nx = np.linspace(0, 2 * np.pi, 200)\ny = np.sin(x)\n\nfig, ax = plt.subplots()\nax.plot(x, y)\nax.set_xlabel(\"x\")\nax.set_ylabel(\"sin(x)\")\nax.set_title(\"A sine wave\")\nplt.show()\n```\n\n::: {.cell-output .cell-output-display}\n![](index_files/figure-html/cell-2-output-1.png){width=610 height=450}\n:::\n:::\n\n\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

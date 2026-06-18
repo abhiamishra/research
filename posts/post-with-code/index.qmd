@@ -1,0 +1,23 @@
+---
+title: "Hello, Quarto"
+author: "Abhi"
+date: "2026-06-17"
+categories: [python, demo]
+---
+
+A quick test that Python execution and figure rendering work end to end.
+
+```{python}
+import matplotlib.pyplot as plt
+import numpy as np
+
+x = np.linspace(0, 2 * np.pi, 200)
+y = np.sin(x)
+
+fig, ax = plt.subplots()
+ax.plot(x, y)
+ax.set_xlabel("x")
+ax.set_ylabel("sin(x)")
+ax.set_title("A sine wave")
+plt.show()
+```
