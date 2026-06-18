@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://abhiamishra.github.io/research/about.html</loc>
-    <lastmod>2026-06-18T02:03:10.488Z</lastmod>
-  </url>
-  <url>
-    <loc>https://abhiamishra.github.io/research/posts/welcome/index.html</loc>
-    <lastmod>2026-06-18T02:03:10.489Z</lastmod>
+    <loc>https://abhiamishra.github.io/research/index.html</loc>
+    <lastmod>2026-06-18T02:06:12.292Z</lastmod>
   </url>
   <url>
     <loc>https://abhiamishra.github.io/research/posts/post-with-code/index.html</loc>
-    <lastmod>2026-06-18T02:03:10.488Z</lastmod>
+    <lastmod>2026-06-18T02:06:12.292Z</lastmod>
   </url>
   <url>
-    <loc>https://abhiamishra.github.io/research/index.html</loc>
-    <lastmod>2026-06-18T02:03:10.488Z</lastmod>
+    <loc>https://abhiamishra.github.io/research/posts/welcome/index.html</loc>
+    <lastmod>2026-06-18T02:06:12.292Z</lastmod>
+  </url>
+  <url>
+    <loc>https://abhiamishra.github.io/research/about.html</loc>
+    <lastmod>2026-06-18T02:06:12.292Z</lastmod>
   </url>
 </urlset>

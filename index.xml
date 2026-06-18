@@ -10,7 +10,7 @@
 <atom:link href="https://abhiamishra.github.io/research/index.xml" rel="self" type="application/rss+xml"/>
 <description>Code and research notes</description>
 <generator>quarto-1.9.38</generator>
-<lastBuildDate>Wed, 17 Jun 2026 05:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 17 Jun 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Hello, Quarto</title>
   <dc:creator>Abhi </dc:creator>
@@ -79,7 +79,7 @@ font-style: inherit;">"A sine wave"</span>)</span>
   <category>python</category>
   <category>demo</category>
   <guid>https://abhiamishra.github.io/research/posts/post-with-code/</guid>
-  <pubDate>Wed, 17 Jun 2026 05:00:00 GMT</pubDate>
+  <pubDate>Wed, 17 Jun 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Welcome</title>
@@ -99,7 +99,7 @@ font-style: inherit;">"A sine wave"</span>)</span>
  ]]></description>
   <category>news</category>
   <guid>https://abhiamishra.github.io/research/posts/welcome/</guid>
-  <pubDate>Sun, 14 Jun 2026 05:00:00 GMT</pubDate>
+  <pubDate>Sun, 14 Jun 2026 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

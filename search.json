@@ -1,17 +1,10 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Research",
     "section": "",
-    "text": "Research and code notes by Abhi."
-  },
-  {
-    "objectID": "posts/welcome/index.html",
-    "href": "posts/welcome/index.html",
-    "title": "Welcome",
-    "section": "",
-    "text": "First post on the research blog."
+    "text": "Hello, Quarto\n\n\n\npython\n\ndemo\n\n\n\n\n\n\n\n\n\nJun 17, 2026\n\n\nAbhi\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nJun 14, 2026\n\n\nAbhi\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "posts/post-with-code/index.html",
@@ -21,10 +14,17 @@
     "text": "A quick test that Python execution and figure rendering work end to end.\n\nimport matplotlib.pyplot as plt\nimport numpy as np\n\nx = np.linspace(0, 2 * np.pi, 200)\ny = np.sin(x)\n\nfig, ax = plt.subplots()\nax.plot(x, y)\nax.set_xlabel(\"x\")\nax.set_ylabel(\"sin(x)\")\nax.set_title(\"A sine wave\")\nplt.show()"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Research",
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome",
     "section": "",
-    "text": "Hello, Quarto\n\n\n\npython\n\ndemo\n\n\n\n\n\n\n\n\n\nJun 17, 2026\n\n\nAbhi\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nJun 14, 2026\n\n\nAbhi\n\n\n\n\n\nNo matching items"
+    "text": "First post on the research blog."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Research and code notes by Abhi."
   }
 ]
